@@ -42,8 +42,8 @@ struct VocabularyDetailView: View {
                 VocabularyWordsView(
                     title: viewModel.word,
                     titleSize: 36,
-                    subTitle: viewModel.furigana,
-                    subTitleSize: 16,
+                    subtitle: viewModel.furigana,
+                    subtitleSize: 16,
                     meaning: viewModel.meaning,
                     meaningSize: 20,
                     reading: viewModel.romaji,

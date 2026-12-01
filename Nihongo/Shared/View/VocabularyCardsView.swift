@@ -84,8 +84,8 @@ struct VocabularyCardsView: View {
                     VocabularyWordsView(
                         title: state.word,
                         titleSize: 22,
-                        subTitle: state.furigana,
-                        subTitleSize: 12,
+                        subtitle: state.furigana,
+                        subtitleSize: 12,
                         meaning: state.meaning,
                         meaningSize: 16,
                         reading: state.romaji,

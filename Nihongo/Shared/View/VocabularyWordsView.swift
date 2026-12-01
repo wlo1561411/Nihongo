@@ -3,8 +3,8 @@ import SwiftUI
 struct VocabularyWordsView: View {
     let title: String
     let titleSize: CGFloat
-    let subTitle: String
-    let subTitleSize: CGFloat
+    let subtitle: String
+    let subtitleSize: CGFloat
     let meaning: String
     let meaningSize: CGFloat
     var reading: String = ""
@@ -12,9 +12,9 @@ struct VocabularyWordsView: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 4) {
-            if subTitle.isEmpty == false {
-                Text(subTitle)
-                    .font(.system(size: subTitleSize, weight: .semibold))
+            if subtitle.isEmpty == false {
+                Text(subtitle)
+                    .font(.system(size: subtitleSize, weight: .semibold))
                     .foregroundStyle(Color.accentBluePrimary)
             }
 
@@ -44,8 +44,8 @@ struct VocabularyWordsView: View {
     VocabularyWordsView(
         title: "Test",
         titleSize: 36,
-        subTitle: "This is test.",
-        subTitleSize: 16,
+        subtitle: "This is test.",
+        subtitleSize: 16,
         meaning: "測試",
         meaningSize: 20
     )
